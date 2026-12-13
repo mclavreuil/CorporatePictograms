@@ -1,1 +1,622 @@
-[]
+[
+  {
+    "path": "arrows/back-circle.svg",
+    "title": "Back arrow in circle"
+  },
+  {
+    "path": "arrows/chevron-right.svg",
+    "title": "Right chevron"
+  },
+  {
+    "path": "arrows/clockwise.svg",
+    "title": "Clockwise arrow"
+  },
+  {
+    "path": "arrows/converge.svg",
+    "title": "Converging arrows"
+  },
+  {
+    "path": "arrows/cycle.svg",
+    "title": "Cycle"
+  },
+  {
+    "path": "arrows/expand.svg",
+    "title": "Expanding arrows"
+  },
+  {
+    "path": "arrows/forward.svg",
+    "title": "Forward arrow"
+  },
+  {
+    "path": "arrows/opposed.svg",
+    "title": "Opposing arrows"
+  },
+  {
+    "path": "arrows/right-triangle.svg",
+    "title": "Right-pointing triangle"
+  },
+  {
+    "path": "arrows/right.svg",
+    "title": "Right arrow"
+  },
+  {
+    "path": "arrows/split.svg",
+    "title": "Branching arrow"
+  },
+  {
+    "path": "arrows/turn-back.svg",
+    "title": "Turn back"
+  },
+  {
+    "path": "arrows/wavy.svg",
+    "title": "Wavy arrow"
+  },
+  {
+    "path": "communication/chat-bubble.svg",
+    "title": "Chat bubble"
+  },
+  {
+    "path": "communication/conversation.svg",
+    "title": "Conversation"
+  },
+  {
+    "path": "communication/message.svg",
+    "title": "Message"
+  },
+  {
+    "path": "communication/paper-plane.svg",
+    "title": "Paper plane send"
+  },
+  {
+    "path": "communication/phone.svg",
+    "title": "Phone handset"
+  },
+  {
+    "path": "content/archive-box.svg",
+    "title": "Archive box"
+  },
+  {
+    "path": "content/attachment.svg",
+    "title": "Paperclip attachment"
+  },
+  {
+    "path": "content/barcode.svg",
+    "title": "Barcode identifier"
+  },
+  {
+    "path": "content/blank-page.svg",
+    "title": "Blank page"
+  },
+  {
+    "path": "content/book.svg",
+    "title": "Book"
+  },
+  {
+    "path": "content/clipboard.svg",
+    "title": "Clipboard"
+  },
+  {
+    "path": "content/document.svg",
+    "title": "Document"
+  },
+  {
+    "path": "content/filing-cabinet.svg",
+    "title": "Filing cabinet"
+  },
+  {
+    "path": "content/folder-search.svg",
+    "title": "Folder search"
+  },
+  {
+    "path": "content/link.svg",
+    "title": "Chain link"
+  },
+  {
+    "path": "content/package.svg",
+    "title": "Package"
+  },
+  {
+    "path": "content/qr-code.svg",
+    "title": "QR code"
+  },
+  {
+    "path": "content/quote.svg",
+    "title": "Quotation marks"
+  },
+  {
+    "path": "content/tag.svg",
+    "title": "Tag"
+  },
+  {
+    "path": "content/text-document.svg",
+    "title": "Text document"
+  },
+  {
+    "path": "data/growth-chart.svg",
+    "title": "Growth chart"
+  },
+  {
+    "path": "data/pie-chart.svg",
+    "title": "Pie chart"
+  },
+  {
+    "path": "finance/dollar.svg",
+    "title": "Dollar"
+  },
+  {
+    "path": "finance/euro.svg",
+    "title": "Euro"
+  },
+  {
+    "path": "finance/pound.svg",
+    "title": "Pound sterling"
+  },
+  {
+    "path": "finance/savings.svg",
+    "title": "Piggy bank savings"
+  },
+  {
+    "path": "finance/shopping-basket.svg",
+    "title": "Shopping basket"
+  },
+  {
+    "path": "finance/shopping-cart.svg",
+    "title": "Shopping cart"
+  },
+  {
+    "path": "geo/home.svg",
+    "title": "House"
+  },
+  {
+    "path": "geo/location-pin.svg",
+    "title": "Location pin"
+  },
+  {
+    "path": "geo/storefront.svg",
+    "title": "Storefront"
+  },
+  {
+    "path": "health/caduceus.svg",
+    "title": "Caduceus"
+  },
+  {
+    "path": "health/capsule.svg",
+    "title": "Medicine capsule"
+  },
+  {
+    "path": "health/capsules.svg",
+    "title": "Medicine capsules"
+  },
+  {
+    "path": "health/first-aid-kit.svg",
+    "title": "First aid kit"
+  },
+  {
+    "path": "health/medicine-bottle.svg",
+    "title": "Medicine bottle"
+  },
+  {
+    "path": "health/pharmacy.svg",
+    "title": "Bowl of Hygieia"
+  },
+  {
+    "path": "infra/app-settings.svg",
+    "title": "Application settings"
+  },
+  {
+    "path": "infra/browser-window.svg",
+    "title": "Browser window"
+  },
+  {
+    "path": "infra/cloud-download.svg",
+    "title": "Cloud download"
+  },
+  {
+    "path": "infra/cloud-power.svg",
+    "title": "Cloud with lightning"
+  },
+  {
+    "path": "infra/cloud-upload.svg",
+    "title": "Cloud upload"
+  },
+  {
+    "path": "infra/cloud.svg",
+    "title": "Cloud"
+  },
+  {
+    "path": "infra/connected-globe.svg",
+    "title": "Connected globe"
+  },
+  {
+    "path": "infra/database.svg",
+    "title": "Database"
+  },
+  {
+    "path": "infra/globe.svg",
+    "title": "Globe"
+  },
+  {
+    "path": "infra/keypad-phone.svg",
+    "title": "Keypad phone"
+  },
+  {
+    "path": "infra/laptop.svg",
+    "title": "Laptop"
+  },
+  {
+    "path": "infra/multi-cloud.svg",
+    "title": "Multiple clouds"
+  },
+  {
+    "path": "infra/network-switch.svg",
+    "title": "Network switch"
+  },
+  {
+    "path": "infra/network.svg",
+    "title": "Network"
+  },
+  {
+    "path": "infra/power-circle.svg",
+    "title": "Electrical power in circle"
+  },
+  {
+    "path": "infra/power.svg",
+    "title": "Electrical power"
+  },
+  {
+    "path": "infra/server-rack.svg",
+    "title": "Server rack"
+  },
+  {
+    "path": "infra/server.svg",
+    "title": "Server"
+  },
+  {
+    "path": "infra/smartphone.svg",
+    "title": "Smartphone"
+  },
+  {
+    "path": "infra/wifi.svg",
+    "title": "Wi-Fi"
+  },
+  {
+    "path": "logos/angular.svg",
+    "title": "Angular logo"
+  },
+  {
+    "path": "logos/apple.svg",
+    "title": "Apple logo"
+  },
+  {
+    "path": "logos/aws.svg",
+    "title": "AWS logo"
+  },
+  {
+    "path": "logos/chrome.svg",
+    "title": "Google Chrome logo"
+  },
+  {
+    "path": "logos/html5.svg",
+    "title": "HTML5 logo"
+  },
+  {
+    "path": "logos/javascript.svg",
+    "title": "JavaScript logo"
+  },
+  {
+    "path": "logos/windows.svg",
+    "title": "Windows logo"
+  },
+  {
+    "path": "logos/xbox.svg",
+    "title": "Xbox logo"
+  },
+  {
+    "path": "media/camera.svg",
+    "title": "Camera"
+  },
+  {
+    "path": "media/image.svg",
+    "title": "Image"
+  },
+  {
+    "path": "media/music.svg",
+    "title": "Music"
+  },
+  {
+    "path": "media/palette.svg",
+    "title": "Artist palette"
+  },
+  {
+    "path": "media/play.svg",
+    "title": "Play"
+  },
+  {
+    "path": "media/volume-high.svg",
+    "title": "High volume"
+  },
+  {
+    "path": "media/volume-low.svg",
+    "title": "Low volume"
+  },
+  {
+    "path": "media/volume-medium.svg",
+    "title": "Medium volume"
+  },
+  {
+    "path": "misc/coffee.svg",
+    "title": "Coffee cup"
+  },
+  {
+    "path": "misc/flashlight.svg",
+    "title": "Flashlight"
+  },
+  {
+    "path": "misc/horse.svg",
+    "title": "Horse"
+  },
+  {
+    "path": "people/desk-worker.svg",
+    "title": "Desk worker"
+  },
+  {
+    "path": "people/graduation.svg",
+    "title": "Graduation cap"
+  },
+  {
+    "path": "people/group.svg",
+    "title": "Standing group"
+  },
+  {
+    "path": "people/man.svg",
+    "title": "Standing man"
+  },
+  {
+    "path": "people/operator.svg",
+    "title": "Operator"
+  },
+  {
+    "path": "people/person.svg",
+    "title": "Person"
+  },
+  {
+    "path": "people/pointing-down.svg",
+    "title": "Hand pointing down"
+  },
+  {
+    "path": "people/pointing-hand-outline.svg",
+    "title": "Pointing hand outline"
+  },
+  {
+    "path": "people/pointing-left.svg",
+    "title": "Hand pointing left"
+  },
+  {
+    "path": "people/pointing-right.svg",
+    "title": "Hand pointing right"
+  },
+  {
+    "path": "people/pointing-up.svg",
+    "title": "Hand pointing up"
+  },
+  {
+    "path": "people/profile.svg",
+    "title": "User profile"
+  },
+  {
+    "path": "people/team.svg",
+    "title": "Team"
+  },
+  {
+    "path": "people/woman.svg",
+    "title": "Standing woman"
+  },
+  {
+    "path": "status/alert-burst.svg",
+    "title": "Alert burst"
+  },
+  {
+    "path": "status/asterisk.svg",
+    "title": "Asterisk"
+  },
+  {
+    "path": "status/check-square.svg",
+    "title": "Check in square"
+  },
+  {
+    "path": "status/check.svg",
+    "title": "Check mark"
+  },
+  {
+    "path": "status/combination-lock-open.svg",
+    "title": "Open combination lock"
+  },
+  {
+    "path": "status/combination-lock.svg",
+    "title": "Locked combination lock"
+  },
+  {
+    "path": "status/cross-circle.svg",
+    "title": "Cross in circle"
+  },
+  {
+    "path": "status/cross-square.svg",
+    "title": "Cross in square"
+  },
+  {
+    "path": "status/cross.svg",
+    "title": "Cross"
+  },
+  {
+    "path": "status/flag.svg",
+    "title": "Flag"
+  },
+  {
+    "path": "status/heart.svg",
+    "title": "Heart"
+  },
+  {
+    "path": "status/help.svg",
+    "title": "Help in circle"
+  },
+  {
+    "path": "status/info-circle.svg",
+    "title": "Information in circle"
+  },
+  {
+    "path": "status/info.svg",
+    "title": "Information"
+  },
+  {
+    "path": "status/minus-circle.svg",
+    "title": "Minus in circle"
+  },
+  {
+    "path": "status/minus-square.svg",
+    "title": "Minus in square"
+  },
+  {
+    "path": "status/padlock-keyhole.svg",
+    "title": "Padlock with keyhole"
+  },
+  {
+    "path": "status/padlock-open.svg",
+    "title": "Open padlock"
+  },
+  {
+    "path": "status/plus-circle.svg",
+    "title": "Plus in circle"
+  },
+  {
+    "path": "status/plus-square.svg",
+    "title": "Plus in square"
+  },
+  {
+    "path": "status/star-outline.svg",
+    "title": "Star outline"
+  },
+  {
+    "path": "status/star.svg",
+    "title": "Star"
+  },
+  {
+    "path": "status/thumbs-down.svg",
+    "title": "Thumbs down"
+  },
+  {
+    "path": "status/thumbs-up.svg",
+    "title": "Thumbs up"
+  },
+  {
+    "path": "status/trophy.svg",
+    "title": "Trophy"
+  },
+  {
+    "path": "transport/airplane.svg",
+    "title": "Airplane"
+  },
+  {
+    "path": "transport/arrival.svg",
+    "title": "Airplane arrival"
+  },
+  {
+    "path": "transport/car-front.svg",
+    "title": "Car front"
+  },
+  {
+    "path": "transport/departure.svg",
+    "title": "Airplane departure"
+  },
+  {
+    "path": "transport/off-road-vehicle.svg",
+    "title": "Off-road vehicle"
+  },
+  {
+    "path": "transport/steering-wheel.svg",
+    "title": "Steering wheel"
+  },
+  {
+    "path": "weather/rain.svg",
+    "title": "Rain"
+  },
+  {
+    "path": "weather/sun.svg",
+    "title": "Sun"
+  },
+  {
+    "path": "weather/umbrella.svg",
+    "title": "Umbrella"
+  },
+  {
+    "path": "weather/water-drop.svg",
+    "title": "Water drop"
+  },
+  {
+    "path": "workflow/alarm-clock.svg",
+    "title": "Alarm clock"
+  },
+  {
+    "path": "workflow/calendar.svg",
+    "title": "Calendar"
+  },
+  {
+    "path": "workflow/checklist.svg",
+    "title": "Checklist"
+  },
+  {
+    "path": "workflow/deposit.svg",
+    "title": "Deposit"
+  },
+  {
+    "path": "workflow/hammer-and-wrench.svg",
+    "title": "Hammer and wrench"
+  },
+  {
+    "path": "workflow/idea.svg",
+    "title": "Light bulb idea"
+  },
+  {
+    "path": "workflow/maintenance.svg",
+    "title": "Maintenance tools"
+  },
+  {
+    "path": "workflow/processing.svg",
+    "title": "Processing"
+  },
+  {
+    "path": "workflow/puzzle-piece.svg",
+    "title": "Puzzle piece"
+  },
+  {
+    "path": "workflow/recycle.svg",
+    "title": "Recycling"
+  },
+  {
+    "path": "workflow/search.svg",
+    "title": "Search"
+  },
+  {
+    "path": "workflow/security.svg",
+    "title": "Security"
+  },
+  {
+    "path": "workflow/send.svg",
+    "title": "Send"
+  },
+  {
+    "path": "workflow/signpost.svg",
+    "title": "Signpost"
+  },
+  {
+    "path": "workflow/strategy.svg",
+    "title": "Strategy diagram"
+  },
+  {
+    "path": "workflow/sync.svg",
+    "title": "Synchronization"
+  },
+  {
+    "path": "workflow/warning.svg",
+    "title": "Warning"
+  }
+]
