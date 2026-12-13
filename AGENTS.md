@@ -1,34 +1,18 @@
-# Instructions du dépôt
+# Repository instructions
 
-Ce dépôt public distribue les pictogrammes SVG utilisés par les schémas Increcio. Le fichier `index.json` à la racine est le catalogue de référence pour les agents et les outils.
+This repository publishes SVG pictograms for Increcio diagrams. The catalog is `index.json` at the repository root.
 
-## Organisation
+## Files and paths
 
-- Ranger les SVG dans un dossier de premier niveau par catégorie, par exemple `infrastructures/serveur.svg`. Créer les catégories au fur et à mesure des ajouts.
-- Utiliser des noms de catégorie, de fichier et des identifiants en minuscules ASCII. Séparer les mots par des tirets. Employer des identifiants stables, même si un pictogramme change de catégorie.
-- Écrire les libellés, descriptions, mots-clés et recommandations d’usage en français, avec les accents.
-- Maintenir le catalogue à jour dans la même modification que les SVG. Trier les entrées par catégorie, puis par identifiant.
+- Use one short top-level directory per category, such as `infra`.
+- Use lowercase ASCII letters, digits, and hyphens for directory and file names. Use the `.svg` extension.
+- Keep SVGs self-contained, with a fitted `viewBox` and a transparent background. Preserve vector geometry and avoid external references, fonts, and scripts.
+- Keep source presentations and working files outside this public repository.
 
-## Catalogue
+## Catalog
 
-Le fichier `index.json` contient `version` (version entière du format) et `pictogrammes` (tableau des entrées). Pour chaque pictogramme, renseigner les champs suivants.
-
-| Champ | Contenu |
-|---|---|
-| `id` | Identifiant stable et unique. |
-| `libelle` | Nom court et compréhensible. |
-| `categorie` | Nom exact du dossier de premier niveau. |
-| `description` | Ce que le pictogramme représente visuellement. |
-| `mots-cles` | Tableau de synonymes ou de termes métier utiles à la recherche. |
-| `usage` | Cas d’usage recommandés et distinctions utiles avec les pictogrammes proches. |
-| `svg` | Chemin relatif depuis la racine, avec des barres obliques. |
-| `recoloration` | `monochrome` si la couleur de premier plan peut être appliquée, ou `originale` si les couleurs de la source doivent être conservées. |
-| `source` | Provenance publiable, par exemple le nom de la bibliothèque et la référence d’origine du pictogramme. |
-
-## SVG et validation
-
-- Conserver les tracés vectoriels, une `viewBox` cadrée et le fond transparent. Les SVG doivent être autonomes, sans dépendance distante, police ni script.
-- Pour un pictogramme monochrome, garder une seule géométrie recolorable. Préserver les aplats et évidements qui font partie du dessin.
-- Vérifier que le JSON est valide, que les identifiants sont uniques, que chaque chemin correspond à un SVG existant et que chaque SVG est référencé.
-- Examiner chaque ajout à petite taille et vérifier les variantes claire et sombre pour un pictogramme monochrome.
-- Publier uniquement les SVG et les métadonnées destinés à être publics. Conserver le PowerPoint source et les fichiers de travail dans leur espace d’origine.
+- Store a JSON array at the root of `index.json`. Each item has exactly two fields, `path` and `title`.
+- Set `path` to the case-sensitive path from the repository root, written as `category/filename.svg` with a forward slash. Set `title` to a short, descriptive English title.
+- Keep entries sorted by `path` and update the index alongside any SVG addition, move, or removal.
+- Verify that each indexed path is unique, resolves to an existing SVG, and that every pictogram SVG has an entry.
+- Consumers fetch the current index when they need to look up pictograms, then retrieve the selected SVGs using their paths.
